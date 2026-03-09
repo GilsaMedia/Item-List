@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "itemgoal",
+  "version": "${version}",
+  "name": "Item Goal Tracker",
+  "description": "Track item collection goals with a HUD overlay.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.itemgoal.ItemGoalClient"]
+  },
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}",
+    "java": ">=21"
+  }
+}
